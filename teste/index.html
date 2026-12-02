@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Aula 02.12.2026</title>
+</head>
+<body>
+    <h1>Aula 02.12.2026</h1>
+
+    <div id="musica" style="display: inline-block; border: solid red 1px; border-radius: 0.5;">
+        <!--  -->
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/AcjZLz8SA30?si=kgSIeBEggN6FOGkn"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <div>
+        <!-- icon anterior -->
+        <svg id="próximo" style="cursor: pointer; background-color: black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="4rem" width="4rem" fill="#00A4EF">
+            <path d="M5.5,18V6h2V18h-2Zm13,0l-9-6l9-6V18Zm-2-6Zm0,2.25V9.75L13.1,12l3.4,2.25Z"/>
+        </svg>
+
+        <!-- icon play -->
+        <svg id="play" style="cursor: pointer; background-color: black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="4rem" width="4rem" fill="#00A4EF">
+            <path d="M5,16.2V7.8L11,12L5,16.2ZM13,16V8h2v8H13Zm4,0V8h2v8H17Z"/>
+        </svg>
+
+        <!-- icon anterior -->
+        <svg id="anterior" style="cursor: pointer; background-color: black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="4rem" width="4rem" fill="#00A4EF">
+            <path d="M16.5,18V6h2V18h-2Zm-11,0V6l9,6l-9,6Zm2-6Zm0,2.25L10.9,12L7.5,9.75v4.5Z"/>
+        </svg>
+    </div>
+    
+</body>
+    <!-- <script>
+        var filaDeMusicas = []
+        filaDeMusicas[0] = "https://www.youtube.com/watch?v=4TYv2PhG89A&list=PL1FaMkF1K9fRHS_UAS9hXxg8CBNQTAo0V&index=24"
+        filaDeMusicas[1] = "https://www.youtube.com/watch?v=wTP2RUD_cL0&list=PL1FaMkF1K9fRHS_UAS9hXxg8CBNQTAo0V&index=30"
+        filaDeMusicas[2] = "https://www.youtube.com/watch?v=PPKv7iQt8U0&list=PL1FaMkF1K9fRHS_UAS9hXxg8CBNQTAo0V&index=48"
+        filaDeMusicas[3] = "https://www.youtube.com/watch?v=aGSKrC7dGcY&list=PL1FaMkF1K9fRHS_UAS9hXxg8CBNQTAo0V&index=20"
+        filaDeMusicas[5] = "https://www.youtube.com/watch?v=AcjZLz8SA30&list=PL1FaMkF1K9fRHS_UAS9hXxg8CBNQTAo0V&index=12"
+
+        const music = document.getElementById("musica")
+        const prev = document.getElementById("anterior")
+        const play = document.getElementById("play")
+        const next = document.getElementById("proximo")
+        
+        // const video = vid.getAttribute("src");
+
+
+        
+        prev.addEventListener("click", function(){
+            // musica.innerHTML = "Música anterior"
+        })
+
+        play.addEventListener("click", function(){
+            const cam = imagem.getAttribute("src");
+            music.innerHTML = `<iframe
+                                width="560"
+                                height="315"
+                                src="https://www.youtube.com/watch?v=4TYv2PhG89A&list=PL1FaMkF1K9fRHS_UAS9hXxg8CBNQTAo0V&index=24"
+                                title="Player de vídeo do YouTube"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen
+                                ></iframe>`
+        })
+
+        next.addEventListener("click", function(){
+            // musica.innerHTML = "Próxima música"
+        })
+    </script> -->
+</html>
