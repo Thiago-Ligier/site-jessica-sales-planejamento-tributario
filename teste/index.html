@@ -39,13 +39,41 @@
     </div>
     
 </body>
-    <!-- <script>
+    <script>
         var filaDeMusicas = []
-        filaDeMusicas[0] = "https://www.youtube.com/watch?v=4TYv2PhG89A&list=PL1FaMkF1K9fRHS_UAS9hXxg8CBNQTAo0V&index=24"
-        filaDeMusicas[1] = "https://www.youtube.com/watch?v=wTP2RUD_cL0&list=PL1FaMkF1K9fRHS_UAS9hXxg8CBNQTAo0V&index=30"
-        filaDeMusicas[2] = "https://www.youtube.com/watch?v=PPKv7iQt8U0&list=PL1FaMkF1K9fRHS_UAS9hXxg8CBNQTAo0V&index=48"
-        filaDeMusicas[3] = "https://www.youtube.com/watch?v=aGSKrC7dGcY&list=PL1FaMkF1K9fRHS_UAS9hXxg8CBNQTAo0V&index=20"
-        filaDeMusicas[5] = "https://www.youtube.com/watch?v=AcjZLz8SA30&list=PL1FaMkF1K9fRHS_UAS9hXxg8CBNQTAo0V&index=12"
+        filaDeMusicas[0] = `<iframe width="560" height="315" src="https://www.youtube.com/embed/AcjZLz8SA30?si=kgSIeBEggN6FOGkn"
+                                title="YouTube video player"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>`
+        filaDeMusicas[1] = `<iframe width="560" height="315" src="https://www.youtube.com/embed/htgr3pvBr-I?si=t6j9LNN2_zP7Z3av"
+                                title="YouTube video player"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>`
+        filaDeMusicas[2] = `<iframe width="560" height="315" src="https://www.youtube.com/embed/Kc71KZG87X4?si=4lnA3iFWlL5C5C1l"
+                                title="YouTube video player"
+                                frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>`
+        filaDeMusicas[3] = `<iframe width="560" height="315" src="https://www.youtube.com/embed/zJYltgvL7Ks?si=3254bJufgEhBFbCW"
+                                title="YouTube video player"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>`
+        filaDeMusicas[5] = `<iframe width="560" height="315" src="https://www.youtube.com/embed/wTP2RUD_cL0?si=G_5iRy_SSimU4aOI"
+                                title="YouTube video player"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>`
 
         const music = document.getElementById("musica")
         const prev = document.getElementById("anterior")
@@ -54,27 +82,23 @@
         
         // const video = vid.getAttribute("src");
 
-
-        
         prev.addEventListener("click", function(){
-            // musica.innerHTML = "Música anterior"
+            for(var x; x < 6; x++){
+                prev.innerHTML = filaDeMusicas[x]
+            }
         })
 
         play.addEventListener("click", function(){
             const cam = imagem.getAttribute("src");
-            music.innerHTML = `<iframe
-                                width="560"
-                                height="315"
-                                src="https://www.youtube.com/watch?v=4TYv2PhG89A&list=PL1FaMkF1K9fRHS_UAS9hXxg8CBNQTAo0V&index=24"
-                                title="Player de vídeo do YouTube"
-                                frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                allowfullscreen
-                                ></iframe>`
+            for(var x; x < 6; x++){
+                play.innerHTML = filaDeMusicas[x]
+            }
         })
 
         next.addEventListener("click", function(){
-            // musica.innerHTML = "Próxima música"
+            for(var x; x < 6; x++){
+                next.innerHTML = filaDeMusicas[x]
+            }
         })
-    </script> -->
+    </script>
 </html>
