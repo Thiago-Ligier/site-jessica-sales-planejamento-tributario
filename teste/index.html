@@ -3,15 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <!-- <meta name="referrer" content="strict-origin-when-cross-origin" /> -->
     <title>ATIVIDADE 02.12.2026</title>
 </head>
 <body onload="inicio()">
-    <h1>TRACK TUBE</h1>
-    <h2>LIGIER TECNOLOGIA</h2>
-    <h3>teste</h3>
-
-    <div id="musica" style="display: inline-block; border: solid red 1px; border-radius: 0.5;">
+    <h1>ATIVIDADE 02.12.2026</h1>
+    
+    <div id="video" style="display: inline-block; border: solid red 1px; border-radius: 0.5;">
         <!-- carrega o primeiro vídeo na função inicio() -->
     </div>
 
@@ -31,62 +29,46 @@
             <path d="M16.5,18V6h2V18h-2Zm-11,0V6l9,6l-9,6Zm2-6Zm0,2.25L10.9,12L7.5,9.75v4.5Z"/>
         </svg>
     </div>
+    <div id="contador">
+        <p></p>
+    </div>
     
 </body>
     <script>
-        var filaDeMusicas = []
-        filaDeMusicas[0] = `<iframe width="560" height="315" src="https://www.youtube.com/embed/gQZCjoJDuX4?si=PTB47Cdnspal-9hy"
-                                title="YouTube video player"
-                                frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin"
-                                allowfullscreen>
-                            </iframe>`
-        filaDeMusicas[1] = `<iframe width="560" height="315" src="https://www.youtube.com/embed/htgr3pvBr-I?si=t6j9LNN2_zP7Z3av"
-                                title="YouTube video player"
-                                frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"
-                                allowfullscreen>
-                            </iframe>`
-        filaDeMusicas[2] = `<iframe width="560" height="315" src="https://www.youtube.com/embed/Kc71KZG87X4?si=4lnA3iFWlL5C5C1l"
-                                title="YouTube video player"
-                                frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin"
-                                allowfullscreen>
-                            </iframe>`
-        filaDeMusicas[3] = `<iframe width="560" height="315" src="https://www.youtube.com/embed/zJYltgvL7Ks?si=3254bJufgEhBFbCW"
-                                title="YouTube video player"
-                                frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin"
-                                allowfullscreen>
-                            </iframe>`
-        filaDeMusicas[5] = `<iframe width="560" height="315" src="https://www.youtube.com/embed/wTP2RUD_cL0?si=G_5iRy_SSimU4aOI"
-                                title="YouTube video player"
-                                frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin"
-                                allowfullscreen>
-                            </iframe>`
+        var filaDeVideos = []
+        filaDeVideos[0] = `<p>Vídeo 1</p>`
+        filaDeVideos[1] = `<p>Vídeo 2</p>`
+        filaDeVideos[2] = `<p>Vídeo 3</p>`
+        filaDeVideos[3] = `<p>Vídeo 4</p>`
+        filaDeVideos[4] = `<p>Vídeo 5</p>`
 
-        const music = document.getElementById("musica")
+        const containerVideo = document.getElementById("video")
         const prev = document.getElementById("anterior")
         const play = document.getElementById("play")
         const next = document.getElementById("proximo")
+
+        var guardaVideoAnterior = filaDeVideos[0]
         
         function inicio(){
-            musica.innerHTML = `<iframe width="560" height="315" src="https://www.youtube.com/embed/AcjZLz8SA30?si=kgSIeBEggN6FOGkn"
-                                    title="YouTube video player"
-                                    frameborder="0"
-                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                    referrerpolicy="strict-origin-when-cross-origin"
-                                    allowfullscreen>
-                                </iframe>`
+            containerVideo.innerHTML = filaDeVideos[0]
         }
 
+        prev.addEventListener("click", function(){
+            containerVideo.innerHTML = guardaVideoAnterior
+        })
+
         var x = 0
-        next.addEventListener("click", function(){
-                    next.innerHTML = filaDeMusicas[1]
-                    x++
+        next.addEventListener("click", function(){ // evento do botão Id = "proximo"
+            if(x < 5){
+                containerVideo.innerHTML = filaDeVideos[x]
+                guardaVideoAnterior = filaDeVideos[x]
+                x++
+                const cont = contador.innerHTML = `<p>${contador}</p>`
+            }
+            else{
+                x = 0
+                containerVideo.innerHTML = filaDeVideos[x]
+            }
         })
     </script>
 </html>

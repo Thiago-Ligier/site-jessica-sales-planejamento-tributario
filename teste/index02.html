@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>ATIVIDADE 02.12.2026</title>
+</head>
+<body >
+    <h1>TRACK TUBE</h1>
+    <h2>LIGIER TECNOLOGIA</h2>
+    <h3>teste</h3>
+
+    <div id="video" style="display: inline-block; border: solid red 1px; border-radius: 0.5;">
+        <!-- carrega o primeiro vídeo na função inicio() -->
+    </div>
+
+    <div>
+        <!-- icon anterior -->
+        <svg id="anterior" style="cursor: pointer; background-color: black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="4rem" width="4rem" fill="#00A4EF">
+            <path d="M5.5,18V6h2V18h-2Zm13,0l-9-6l9-6V18Zm-2-6Zm0,2.25V9.75L13.1,12l3.4,2.25Z"/>
+        </svg>
+
+        <!-- icon play
+        <svg id="play" style="cursor: pointer; background-color: black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="4rem" width="4rem" fill="#00A4EF">
+            <path d="M5,16.2V7.8L11,12L5,16.2ZM13,16V8h2v8H13Zm4,0V8h2v8H17Z"/>
+        </svg> -->
+
+        <!-- icon anterior -->
+        <svg id="proximo" style="cursor: pointer; background-color: black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="4rem" width="4rem" fill="#00A4EF">
+            <path d="M16.5,18V6h2V18h-2Zm-11,0V6l9,6l-9,6Zm2-6Zm0,2.25L10.9,12L7.5,9.75v4.5Z"/>
+        </svg>
+    </div>
+    
+</body>
+    <script>
+        var filaDeVideos = []
+        filaDeVideos[0] = `<p>Vídeo 1</p>`
+        filaDeVideos[1] = `<p>Vídeo 2</p>`
+        filaDeVideos[2] = `<p>Vídeo 3</p>`
+        filaDeVideos[3] = `<p>Vídeo 4</p>`
+        filaDeVideos[5] = `<p>Vídeo 5</p>`
+
+        const containerVideo = document.getElementById("video")
+        const prev = document.getElementById("anterior")
+        const play = document.getElementById("play")
+        const next = document.getElementById("proximo")
+        
+        function inicio(){
+            containerVideo.innerHTML = filaDeVideos[0]
+        }
+
+        // var x = 0
+        // next.addEventListener("click", function(){
+        //     containerVideo.innerHTML = `<p> puta que pariu</p>`
+        //     x++
+        // })
+    </script>
+</html>
