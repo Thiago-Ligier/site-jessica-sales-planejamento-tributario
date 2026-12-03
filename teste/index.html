@@ -6,19 +6,13 @@
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>Aula 02.12.2026</title>
 </head>
-<body>
+<body onload="inicio()">
     <h1>Aula 02.12.2026</h1>
     <h2>TECNOLOGIA</h2>
 
     <div id="musica" style="display: inline-block; border: solid red 1px; border-radius: 0.5;">
         <!--  -->
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/AcjZLz8SA30?si=kgSIeBEggN6FOGkn"
-            title="YouTube video player"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-        </iframe>
+        
     </div>
 
     <div>
@@ -82,18 +76,28 @@
         
         // const video = vid.getAttribute("src");
 
+        function inicio(){
+            musica.innerHTML = `<iframe width="560" height="315" src="https://www.youtube.com/embed/AcjZLz8SA30?si=kgSIeBEggN6FOGkn"
+                                    title="YouTube video player"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                </iframe>`
+        }
+
         prev.addEventListener("click", function(){
             for(var x; x < 6; x++){
                 prev.innerHTML = filaDeMusicas[x]
             }
         })
 
-        play.addEventListener("click", function(){
-            const cam = imagem.getAttribute("src");
-            for(var x; x < 6; x++){
-                play.innerHTML = filaDeMusicas[x]
-            }
-        })
+        // play.addEventListener("click", function(){
+        //     const cam = imagem.getAttribute("src");
+        //     for(var x; x < 6; x++){
+        //         play.innerHTML = filaDeMusicas[x]
+        //     }
+        // })
 
         next.addEventListener("click", function(){
             for(var x; x < 6; x++){
