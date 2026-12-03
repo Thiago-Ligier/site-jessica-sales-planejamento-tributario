@@ -53,8 +53,10 @@
             containerVideo.innerHTML = filaDeVideos[0]
         }
 
+        var ultimo
         prev.addEventListener("click", function(){
-            containerVideo.innerHTML = guardaVideoAnterior
+            containerVideo.innerHTML = ultimo
+            ultimo--
         })
 
         var x = 0
@@ -62,6 +64,7 @@
             if(x < 5){
                 containerVideo.innerHTML = filaDeVideos[x]
                 guardaVideoAnterior = filaDeVideos[x]
+                ultimo = guardaVideoAnterior
                 x++
                 const cont = contador.innerHTML = `<p> X = ${x}</p>`
             }
